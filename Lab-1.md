@@ -98,9 +98,40 @@ Prerequisites:
 1. Replace it with the mean of the respective feature if it present but in this dataset it is not available so this step is skipped.
 1. Divide the data set into train and test.
 1. Now with the elbow method, we will find the optimal number of cluster
-1. As you can see the plot, 5 is the optimal number of clusters.
-1. Now calculate the silhouette_score for 5 clusters by doing KMeans for 5 clusters.
+1. As you can see the plot, 2 is the optimal number of clusters.
+1. Now calculate the silhouette_score for 2 clusters by doing KMeans for 2 clusters.
 1. Apply PCA on the data.
 1. For the results obtained from PCA, check if the score is improving or not.
 # Code
+### Imports
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Imports_code.PNG)
+### Import the Data to to data frame
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/data_code.PNG)
+### Elbow Code
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Elbow_code.PNG)
+## Kmeans code
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Kmeans_code.PNG)
+### Standardization
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Standardization_code.PNG)
+### Kmeans after PCA
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/kmeans_afterPCA_code.PNG)
+
 # Output
+### Private column counts
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Valuecounts.PNG)
+### Null counts
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Nullcounts.PNG)
+## Elbow Graph
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/ElbowGraph.PNG)
+### Clustering
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Clustering.PNG)
+### Scores before and after PCA
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Score_Before_PCA.PNG)
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Clustering/Score_After_PCA.PNG)
+
+### Conclusion
+1. From Elbow method we got to know that the optimal number of clusters is "2"
+1. There are no null values so replacing with mean is not required
+1. After standardization the Score is not improving much so without it we can do PCA and it fetched good result.
+1. The score is improved from 55 to 59 percent after applying PCA with 2 dimensions.
+
