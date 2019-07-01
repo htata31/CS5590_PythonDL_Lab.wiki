@@ -32,16 +32,54 @@ Prerequisites:
 
 # Dictionary with keys as names and values
 # Code
+* Take a list as input
+* Create a dict with the help of defaultdict with values data type as list
+* Parse the list and store all the values into their respective key
+* Now sort the dictionary based on key 
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Tuple/Tuple_code.PNG)
 # Output
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Tuple/Tuple_output.PNG)
 
 # Longest substring
 # Code
+1. Take the string as an input
+1. Iterate through every character and make substrings
+1. Stop the substring if it gets the repeated character
+1. Store each substring in a dictionary with value as its length
+1. Append all the dictionary into the list
+1. Search for max values in that list
+1. Iterate through the list and get only the substrings dictionaries which match with max length
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/SubsString/Substring_code.PNG)
 # Output
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/SubsString/Substring_output.PNG)
 
 
 # Library Management System
 # Code
+* Below is the class Library i.e parent class
+* Which has features(methods) like displaying books, checkout, and check-in the books.
+* BookList is a list which stores all the book when the class is called.
+* It should be static 
+## Library Class (parent)
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Library_class.PNG)
+## LoanBook Class 
+* It is inheriting the parent Library class.
+* It features is that lending books from another library
+* It uses the super call in it
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Loan_Books.PNG)
+## Student Class
+* This class also inherits the library class
+* It features storing the student information 
+* It checks out and check-in the book to the students
+* Display the student information
+* The phone number has been declared as a private variable
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Student_class.PNG)
+## Accessing the classes
+* Different use-cases, how the library system works
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Classes_Accesing.PNG)
 # Output
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Class_Output1.PNG)
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab1/Documentation/Library/Class_Output2.PNG)
 
 # Multiple Regression
 # Code
@@ -52,5 +90,17 @@ Prerequisites:
 # Output
 
 # K-means
+1. Import the required libraries like seaborn, pandas, matplotlib, kmeans, pathlib
+1. Load the data set into a data frame with the help of path lib.
+1. For better information print the tenure counts
+1. Now find the null counts in the data set.
+1. After printing the null counts we will get to know that any null values present.
+1. Replace it with the mean of the respective feature if it present but in this dataset it is not available so this step is skipped.
+1. Divide the data set into train and test.
+1. Now with the elbow method, we will find the optimal number of cluster
+1. As you can see the plot, 5 is the optimal number of clusters.
+1. Now calculate the silhouette_score for 5 clusters by doing KMeans for 5 clusters.
+1. Apply PCA on the data.
+1. For the results obtained from PCA, check if the score is improving or not.
 # Code
 # Output
