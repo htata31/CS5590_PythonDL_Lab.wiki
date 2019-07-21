@@ -32,3 +32,10 @@
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-5.png)
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-6.png)
 
+* Predicted the data on the unseen observations.
+* Evaluating the model performance.
+* Used the Sklearn Confusion matrix to know the model Accuracy, Precision, Recall and F1 Score.
+* Accuracy we got is 87%. The average Precision score is 100%, the average Recall score is 87% and the average F1 score is 93%. 
+* In the business case, we need to have more Recall score. As it is okay if we put the spam data in the main folder while not labeling the correct data as spam. 
+
+![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-7.png)
