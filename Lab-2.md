@@ -32,7 +32,9 @@ Class ID: 30
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Mae_Loss.PNG)
 ## Tensorboard Plot
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Load_tensorboard_code.PNG)
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Mae_plot.PNG)
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Loss_plot.PNG)
 
 
