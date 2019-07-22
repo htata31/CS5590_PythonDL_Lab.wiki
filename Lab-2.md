@@ -33,6 +33,7 @@ Class ID: 30
 1. Epochs
 1. Activation Function
 1. Optimizer
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Hyperparameters1.PNG)
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Hyperparameters2.PNG)
 ## Model
@@ -41,7 +42,8 @@ Class ID: 30
 ## MAE and Loss
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Mae_Loss.PNG)
 ## Tensorboard Plot
-* Show the graph in TensorBoard
+* Show the graph in TensorBoard.
+
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Load_tensorboard_code.PNG)
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Linear%20Regression/Mae_plot.PNG)
@@ -52,6 +54,7 @@ Class ID: 30
 # Logistic Regression
 ## Import 
 * Import the packages required for doing Logistic Regression like layers, matplotlib, pandas, numpy, tensorboard, etc.
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Import_Statements.PNG)
 ## Load Dataset 
 * Load the dataset.
@@ -63,6 +66,7 @@ Class ID: 30
 1. Epochs
 1. Activation Function
 1. Optimizer
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Hyperparameters1.PNG)
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Hyperparameters2.PNG)
 # Model1
@@ -82,7 +86,7 @@ Class ID: 30
 ## Code
 * Fit the model as follows with loss "binary cross entropy", metrics with accuracy and add the tensboard callback 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Model2_code.PNG)
-## Accuracy and Loss
+## Accuracy
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Model2_acc.PNG)
 ## Tensorboard Plot
 * Show the graph in TensorBoard
@@ -94,6 +98,7 @@ Class ID: 30
 # Image Classification With CNN
 ## Import
 * Import the packages required for doing Logistic Regression like layers, matplotlib, pandas, numpy, tensorboard, etc.
+
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Image%20Classification/Import_Statements.PNG)
 ## Load Dataset 
 * Load the cifar 100 dataset.
