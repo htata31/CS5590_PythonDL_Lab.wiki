@@ -96,7 +96,7 @@ Class ID: 30
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/Logistic%20Regression/Acc2_plot.PNG)
 
 
-## Text Classification with CNN Model 
+# Text Classification with CNN Model 
 * Importing the necessary libraries for Implementing the text classification with the CNN model.
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-1.png) 
@@ -139,7 +139,7 @@ Class ID: 30
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-7.png)
 
-## Text Classification with RNN Model
+# Text Classification with RNN Model
 * Importing the necessary libraries for Implementing the text classification with the RNN model.
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/4-1.png) 
@@ -178,8 +178,14 @@ Class ID: 30
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/4-6.png)
 
+# Comparing the results for CNN and RNN on text classification
 
-
+* Basically, We have taken the SPAM dataset, which is used to classify whether a particular message is Spam or Ham.
+* As per this scenario, We need to have more Recall score. As it is okay if we put the spam data in the main folder while not labeling the correct data as spam.
+* So both the models resulted in the same accuracy and recall score which 87%.
+* Usually, RNN works well when there is more biased on the history data. As these are user-entered free texts the CNN would computer faster and would yield better accuracy.
+* CNN model works better for text data when it is noisier and contains a long sentence with a large corpus of data and it is faster to train.
+ 
 # Image Classification With CNN
 ## Import
 * Import the packages required for doing Logistic Regression like layers, matplotlib, pandas, numpy, tensorboard, etc.
