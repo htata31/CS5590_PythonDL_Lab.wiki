@@ -1,3 +1,4 @@
+## Text Classification with CNN Model 
 * Importing the necessary libraries for Implementing the text classification with the CNN model.
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/3-1.png) 
