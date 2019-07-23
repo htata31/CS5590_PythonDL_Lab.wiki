@@ -1,3 +1,4 @@
+## Text Classification with RNN Model
 * Importing the necessary libraries for Implementing the text classification with the RNN model.
 
 ![](https://github.com/htata31/CS5590_PythonDL_Lab/blob/master/Lab%202/Documentation/4-1.png) 
